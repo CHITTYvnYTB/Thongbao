@@ -1,44 +1,8 @@
-Bản cập nhật mới
-Căn cứ vũ trụ mới đã có mặt.
+Cập nhật 1.3
+Thêm ảnh trong thông báo.
 ---
-Chào mừng
-Cảm ơn bạn đã dùng CHYRIS 3D.
+Cập nhật 1.2
+Chạy mượt hơn trên máy yếu.
 ---
-yyyggg
-Sửa lại biểu tượng cho nút thị trưởng và bên trong thành biểu tượng custom để thiết bị nào cũng thấy, lây phong cách của thanh trạng thái thời gian, làm cho thanh đó khi mở có nút gọn gàng đủ bai lớp và có tên, khi ấn vào nút trong phần thị trưởng nó sẽ mở trang mới có chứa vật phẩm cụ thể đang là lều, bỏ nút xoay, chỉ xoay khi ấn vào https://youtu.be/uuC1jFi5mTQ?si=iXQ8139JjGVc2mkA lều
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
----
-77yghiiuhgt
-iuyggghbbnhjhb
+Cập nhật 1.1
+Căn cứ vũ trụ mới.
