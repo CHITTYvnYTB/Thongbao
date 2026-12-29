@@ -1,5 +1,5 @@
 Cập nhật 1.3
-Thêm ảnh trong thông báo.
+Thêm ảnh trong thông báo. https://github.com/CHITTYvnYTB/Thongbao/blob/26c2b7fe4e91d77bdf308f5b600854d3c20789f8/file_00000000fd8c920bb9485551c8cd7528.png
 ---
 Cập nhật 1.2
 Chạy mượt hơn trên máy yếu.
